@@ -21,13 +21,12 @@ export default function PortfolioCompanion(){
  const [open,setOpen]=useState(false),[hidden,setHidden]=useState(false);
  const [dock,setDock]=useState({left:false,lift:0});
  useEffect(()=>{
-  let timer:ReturnType<typeof setTimeout>;
-  const show=(message:string,mood:CompanionMood)=>{clearTimeout(timer);setNote({message,mood});setOpen(true);timer=setTimeout(()=>setOpen(false),8000)};
+  const show=(message:string,mood:CompanionMood)=>{setNote({message,mood})};
   const observer=new IntersectionObserver(entries=>{const matches=entries.filter(entry=>entry.isIntersecting);if(!matches.length)return;const entry=matches[matches.length-1];const index=stops.findIndex(([selector])=>entry.target.matches(selector));if(index>=0){setDock({left:index%2===1||stops[index][0]==='#contact',lift:index%3===1?55:0});show(stops[index][1],'curious')}},{rootMargin:'-20% 0px -60% 0px'});
   stops.forEach(([selector])=>{const el=document.querySelector(selector);if(el)observer.observe(el)});
   const feedback=(event:Event)=>{const detail=(event as CustomEvent<{message:string;mood:CompanionMood}>).detail;setDock({left:true,lift:0});show(detail.message,detail.mood)};
   window.addEventListener('portfolio:companion',feedback);
-  return()=>{observer.disconnect();clearTimeout(timer);window.removeEventListener('portfolio:companion',feedback)};
+  return()=>{observer.disconnect();window.removeEventListener('portfolio:companion',feedback)};
  },[]);
  if(hidden)return <button className="pip-restore" onClick={()=>{setHidden(false);setOpen(true)}} aria-label="Show Pip portfolio guide">Pip ✦</button>;
  return <aside className={'pip-guide mood-'+note.mood+(dock.left?' pip-dock-left':' pip-dock-right')} style={{'--pip-dock':dock.left?0:1,'--pip-lift':-dock.lift+'px'} as CSSProperties} aria-label="Pip portfolio guide">
