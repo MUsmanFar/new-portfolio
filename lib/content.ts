@@ -557,25 +557,21 @@ export const projects: Project[] = [
     ]
   },
   {
-    "id": "usman-portfolio",
-    "screenshot": "/assets/usman-portfolio.webp",
+    "id": "atif-mir",
+    "screenshot": "/assets/projects/atif-mir.webp",
     "category": "motion",
-    "title": "Usman Farooqi — Personal Portfolio",
-    "industry": "Interactive portfolio",
-    "platform": "Next.js · GSAP · Three.js",
+    "title": "Atif Mir",
+    "industry": "HR / leadership coaching / personal portfolio",
+    "platform": "Vibe Coding · AI-assisted development",
     "role": "Vibe Coding Creator",
-    "description": "A cinematic personal portfolio built through vibe coding, featuring interactive storytelling, refined motion, and immersive digital experiences.",
+    "description": "A personal portfolio for an HR and leadership coach, bringing his career, coaching perspectives and social content together through an interactive blue-toned experience.",
     "responsibilities": [
-      "Personally created the portfolio through Vibe Coding.",
-      "Developed cinematic scrolling, interactive sections and 2D/3D visuals.",
-      "Adapted the experience for desktop, tablet and mobile."
+      "Created the personal portfolio through Vibe Coding.",
+      "Presented career experience, leadership coaching and social content in a connected website experience.",
+      "Adapted the layout for desktop, tablet and mobile."
     ],
-    "tags": [
-      "Vibe Coding",
-      "2D / 3D",
-      "Cinematic motion"
-    ],
-    "url": "https://usman-farooqi.vercel.app"
+    "tags": ["Portfolio", "Vibe Coding", "Interactive design"],
+    "url": "https://atifmir.com/"
   },
   {
     "id": "sameer-majeed",
