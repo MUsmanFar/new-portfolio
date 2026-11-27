@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useState,type CSSProperties} from 'react';
+import MarketplaceLinks from './MarketplaceLinks';
 import type {CompanionMood} from '@/lib/companion';
 
 const stops=[
@@ -31,6 +32,7 @@ export default function PortfolioCompanion(){
  if(hidden)return <button className="pip-restore" onClick={()=>{setHidden(false);setOpen(true)}} aria-label="Show Pip portfolio guide">Pip ✦</button>;
  return <aside className={'pip-guide mood-'+note.mood+(dock.left?' pip-dock-left':' pip-dock-right')} style={{'--pip-dock':dock.left?0:1,'--pip-lift':-dock.lift+'px'} as CSSProperties} aria-label="Pip portfolio guide">
   {open&&<div className="pip-bubble"><div><span>PIP / YOUR LITTLE GUIDE</span><button onClick={()=>setOpen(false)} aria-label="Close guide hint">×</button></div><p role="status">{note.message}</p><button className="pip-hide" onClick={()=>setHidden(true)}>Hide guide</button></div>}
+  <MarketplaceLinks variant="floating" heading="Also find me on"/>
   <button className="pip-character" aria-label={open?'Close Pip hint':'Open Pip hint'} aria-expanded={open} onClick={()=>setOpen(value=>!value)}>
    <svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><defs><radialGradient id="pip-body" cx=".32" cy=".24" r=".8"><stop stopColor="#efffb6"/><stop offset=".5" stopColor="#c8f56a"/><stop offset="1" stopColor="#6caa32"/></radialGradient></defs><ellipse cx="61" cy="109" rx="27" ry="4" fill="#000" opacity=".22"/><g className="pip-float"><path d="M57 30Q50 8 32 15Q34 34 57 30" fill="#98c84e"/><path d="M58 29Q61 5 82 12Q80 30 58 29" fill="#d4ff80"/><path className="pip-hand" d="M25 65Q10 57 13 48M94 65Q109 57 106 46" stroke="#c9f874" strokeWidth="7" strokeLinecap="round"/><path d="M41 94l-5 8M79 94l6 8" stroke="#a3d84e" strokeWidth="9" strokeLinecap="round"/><path d="M60 28C87 28 99 49 97 72C95 94 78 101 60 101C40 101 23 89 23 70C23 45 36 28 60 28Z" fill="url(#pip-body)"/><ellipse cx="41" cy="72" rx="7" ry="4" fill="#fb9e8b" opacity=".55"/><ellipse cx="80" cy="72" rx="7" ry="4" fill="#fb9e8b" opacity=".55"/><g className="pip-eyes" fill="#243714"><ellipse cx="46" cy="60" rx="4" ry="6"/><ellipse cx="74" cy="60" rx="4" ry="6"/></g><path className="pip-brows" d="m40 49 11 3m18 0 11-3" stroke="#243714" strokeWidth="2.5" strokeLinecap="round"/>{note.mood==='concerned'?<path d="M53 81Q60 73 67 81" stroke="#243714" strokeWidth="3" strokeLinecap="round"/>:note.mood==='thinking'?<ellipse cx="61" cy="79" rx="4" ry="5" fill="#243714"/>:<path d="M51 76Q60 88 70 76" stroke="#243714" strokeWidth="3" strokeLinecap="round"/>}<path d="M36 46Q42 36 52 36" stroke="#fff" opacity=".5" strokeWidth="4" strokeLinecap="round"/></g></svg>
   </button>

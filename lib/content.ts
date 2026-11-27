@@ -10,8 +10,8 @@ export const site = {
  role: "Web Developer · Vibe Coding Creator · Project Manager",
  location: "Lahore, Pakistan", email: "usmanfar2002@gmail.com",
  marketplaceLinks: [
-  {name: "Fiverr", label: "My gigs", url: "https://www.fiverr.com/users/usmanfarooqi411/manage_gigs"},
-  {name: "Whop", label: "My products", url: "https://whop.com/dashboard/biz_zeRn1RshYvGgS6/products/"},
+  {name: "Fiverr", label: "Explore my services", url: "https://www.fiverr.com/usmanfarooqi411?public_mode=true"},
+  {name: "Whop", label: "Browse my products", url: "https://whop.com/usman-farooqi/products/"},
  ],
  linkedin: "https://www.linkedin.com/in/usman-farooqi-172b14248/",
  portrait: "/hero-mascot.png", headline: "Hi, I'm Usman",

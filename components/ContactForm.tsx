@@ -2,6 +2,7 @@
 import {ArrowIcon,CloseIcon} from './UiIcons';
 import {useRef,useState} from 'react';
 import SelectMenu from './SelectMenu';
+import MarketplaceLinks from './MarketplaceLinks';
 import {tellCompanion} from '@/lib/companion';
 import {submitContact,type ContactDetails} from '@/lib/contact';
 export default function ContactForm(){
@@ -24,5 +25,6 @@ export default function ContactForm(){
   <div className="contact-trap" aria-hidden="true"><label htmlFor="contact-website">Leave this field empty</label><input id="contact-website" name="website" tabIndex={-1} autoComplete="off"/></div>
   <button type="submit" disabled={status==='sending'}>{status==='sending'?'Sending your message…':'Send project enquiry'}<span aria-hidden="true"><ArrowIcon/></span></button>
   </fieldset><p role="status" aria-live="polite" className={'form-note form-'+status}>{status==='success'?'Thank you — your enquiry has been sent. I’ll be in touch by email.':status==='error'?'Unable to confirm delivery. Please check your fields and connection, or use the email link beside this form.':status==='sending'?'Please wait while your enquiry is sent.':'Your details will only be used to respond to your enquiry.'}</p>
+ <MarketplaceLinks heading="Prefer a platform? Find me here."/>
  </form>
 }
