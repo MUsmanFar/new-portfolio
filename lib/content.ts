@@ -11,6 +11,7 @@ export const site = {
  location: "Lahore, Pakistan", email: "usmanfar2002@gmail.com",
  marketplaceLinks: [
   {name: "Fiverr", label: "Explore my services", url: "https://www.fiverr.com/usmanfarooqi411?public_mode=true"},
+  {name: "LinkedIn", label: "View my profile", url: "https://www.linkedin.com/in/usman-farooqi-172b14248/"},
   {name: "Whop", label: "Browse my products", url: "https://whop.com/usman-farooqi/products/"},
  ],
  linkedin: "https://www.linkedin.com/in/usman-farooqi-172b14248/",
@@ -370,24 +371,6 @@ export const projects: Project[] = [
     "screenshot": "/assets/projects/halal-musafir.webp"
   },
   {
-    "id": "rizitech",
-    "category": "wordpress",
-    "title": "Rizitech LLC",
-    "industry": "Technology / IT services",
-    "platform": "WordPress",
-    "role": "WordPress Developer",
-    "description": "A WordPress business website presenting IT services and company expertise.",
-    "responsibilities": [
-      "WordPress website development and management."
-    ],
-    "tags": [
-      "WordPress",
-      "Technology / IT services"
-    ],
-    "url": "https://rizitech.com",
-    "screenshot": "/assets/projects/rizitech.webp"
-  },
-  {
     "id": "qari",
     "category": "shopify",
     "title": "Qari Mobiles",
@@ -403,43 +386,6 @@ export const projects: Project[] = [
       "eCommerce"
     ],
     "screenshot": "/assets/qari-mobiles.webp"
-  },
-  {
-    "id": "salaar",
-    "category": "wordpress",
-    "title": "Salaar Centre",
-    "industry": "eCommerce",
-    "platform": "WordPress / WooCommerce",
-    "role": "WordPress Developer",
-    "description": "A WooCommerce storefront for home appliances, with product browsing and customer enquiries.",
-    "responsibilities": [
-      "WordPress and WooCommerce storefront development and store presentation."
-    ],
-    "tags": [
-      "WordPress",
-      "WooCommerce",
-      "eCommerce"
-    ],
-    "url": "https://salaarcentre.com",
-    "screenshot": "/assets/projects/salaar.webp"
-  },
-  {
-    "id": "lahore",
-    "category": "shopify",
-    "title": "Lahore Centre",
-    "industry": "eCommerce",
-    "platform": "Shopify",
-    "role": "Shopify Developer",
-    "description": "A Shopify storefront with organized products and a responsive shopping experience.",
-    "responsibilities": [
-      "Shopify storefront development and store presentation."
-    ],
-    "tags": [
-      "Shopify",
-      "eCommerce"
-    ],
-    "url": "https://lahorecentre.com",
-    "screenshot": "/assets/projects/lahore.webp"
   },
   {
     "id": "america",
@@ -570,7 +516,11 @@ export const projects: Project[] = [
       "Presented career experience, leadership coaching and social content in a connected website experience.",
       "Adapted the layout for desktop, tablet and mobile."
     ],
-    "tags": ["Portfolio", "Vibe Coding", "Interactive design"],
+    "tags": [
+      "Portfolio",
+      "Vibe Coding",
+      "Interactive design"
+    ],
     "url": "https://atifmir.com/"
   },
   {

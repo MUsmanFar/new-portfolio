@@ -81,3 +81,8 @@
  .marketplace-cards small{font-size:10px;line-height:1.5}
 }
 @media(max-width:360px){.navigation>nav a{font-size:9px;padding-inline:4px}.navigation .wordmark{font-size:27px}.navigation .marketplace-compact .marketplace-brand{width:26px}.navigation .marketplace-compact .brand-fiverr img{width:25px}}
+/* Three public profiles share the same placements and compact sizing. */
+.marketplace-floating{grid-template-columns:repeat(3,minmax(0,1fr));width:150px}
+.marketplace-brand.brand-linkedin img{width:24px;height:24px}
+@media(max-width:760px){.marketplace-floating{width:134px}.marketplace-floating .marketplace-brand{width:32px}.navigation .marketplace-compact .brand-linkedin img{width:22px;height:22px}}
+@media(max-width:360px){.navigation .marketplace-compact{gap:3px}.navigation .marketplace-compact>a{padding:2px}.navigation .marketplace-compact .marketplace-brand{width:24px}.navigation .marketplace-compact .brand-fiverr img{width:23px}.navigation>nav a{padding-inline:3px}}
